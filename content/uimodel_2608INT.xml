@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel adoev="2026" csempeMod="MENU" id="2608INT" info="Havi bevallás a 2019. évi CXXII. törvény 87. § szerinti kötelezettek részére a szociális hozzájárulási adóról, a járulékokról és egyéb adatokról" mainDocumentId="2608INTA" major="1" minor="0" mukodesiMod="NORMAL" name="2608INT kötegelt nyomtatvány" templateType="multi" tipus="BEVALLAS" webDefaultLength="4" webInfo="Havi bevallás a 2019. évi CXXII. törvény 87. § szerinti kötelezettek részére a szociális hozzájárulási adóról, a járulékokról és egyéb adatokról" webName="2608INT" webOnell="false">
+<WebUIModel adoev="2026" csempeMod="MENU" id="2608INT" info="Havi bevallás a 2019. évi CXXII. törvény 87. § szerinti kötelezettek részére a szociális hozzájárulási adóról, a járulékokról és egyéb adatokról" mainDocumentId="2608INTA" major="3" minor="0" mukodesiMod="NORMAL" name="2608INT kötegelt nyomtatvány" templateType="multi" tipus="BEVALLAS" webDefaultLength="4" webInfo="Havi bevallás a 2019. évi CXXII. törvény 87. § szerinti kötelezettek részére a szociális hozzájárulási adóról, a járulékokról és egyéb adatokról / Monthly Declaration on Social Contribution Tax, Contributions and Other Data for Subjects as per Section 87 of Act CXXII of 2019" webName="2608INT" webOnell="false">
     <Form id="2608INTA" name="2608INTA" webDefaultLength="4" webInfo="Havi bevallás a 2019. évi CXXII. törvény 87. § szerinti kötelezettek részére a szociális hozzájárulási adóról, a járulékokról és egyéb adatokról" webName="2608INTA">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -383,46 +383,46 @@
             <Fid>0CXXXXC0002NA</Fid>
             <EnabledView>VERTICAL</EnabledView>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG7_V1">
-                <Field id="0CXXXXC0002AA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A2" webLength="4" wId="FG7_V1_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                <Field id="0CXXXXC0002AA" label="Adóazonosító jele / Tax identification code " labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A2" webLength="4" wId="FG7_V1_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG7_V2">
-                <Field id="0CXXXXC0002BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]B2" webLength="4" wId="FG7_V2_F1" calculated="false" default="false" irids="3" mask="###-###-###" maxLength="11" metaType="1"/>
+                <Field id="0CXXXXC0002BA" label="Társadalombiztosítási azonosító jele / Social security ID no. " labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]B2" webLength="4" wId="FG7_V2_F1" calculated="false" default="false" irids="3" mask="###-###-###" maxLength="11" metaType="1"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG7_V3">
-                <Field id="0CXXXXC0002CA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]C2" webLength="4" wId="FG7_V3_F1" calculated="false" default="false" dynList="false" irids="8" matrixDelimiter="=" matrixFieldColNum="1" matrixFieldList="1,2" matrixId="egyseges_titulus" maxLength="11" metaType="1" validation="false"/>
+                <Field id="0CXXXXC0002CA" label="Titulus / Title" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]C2" webLength="4" wId="FG7_V3_F1" calculated="false" default="false" dynList="false" irids="8" matrixDelimiter="=" matrixFieldColNum="1" matrixFieldList="1,2" matrixId="egyseges_titulus" maxLength="11" metaType="1" validation="false"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG7_V4">
-                <Field id="0CXXXXC0002DA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]D2" webLength="4" wId="FG7_V4_F1" calculated="false" default="false" irids="7" maxLength="40" metaType="1"/>
+                <Field id="0CXXXXC0002DA" label="Családi neve / Family name" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]D2" webLength="4" wId="FG7_V4_F1" calculated="false" default="false" irids="7" maxLength="40" metaType="1"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG7_V5">
-                <Field id="0CXXXXC0002EA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]E2" webLength="4" wId="FG7_V5_F1" calculated="false" default="false" irids="7" maxLength="40" metaType="1"/>
+                <Field id="0CXXXXC0002EA" label="utóneve / Given name " labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]E2" webLength="4" wId="FG7_V5_F1" calculated="false" default="false" irids="7" maxLength="40" metaType="1"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG7_V6">
-                <Field id="0CXXXXC0002FA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]F2" webLength="4" wId="FG7_V6_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                <Field id="0CXXXXC0002FA" label="Születési neve / Name at birth" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]F2" webLength="4" wId="FG7_V6_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG7_V7">
-                <Field id="0CXXXXC0002GA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]G2" webLength="4" wId="FG7_V7_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                <Field id="0CXXXXC0002GA" label="utóneve / Given name " labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]G2" webLength="4" wId="FG7_V7_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG7_V8">
-                <Field id="0CXXXXC0002HA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]H2" webLength="4" wId="FG7_V8_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                <Field id="0CXXXXC0002HA" label="Anyja születési neve / Mother´s name at birth " labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]H2" webLength="4" wId="FG7_V8_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG7_V9">
-                <Field id="0CXXXXC0002IA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]I2" webLength="4" wId="FG7_V9_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                <Field id="0CXXXXC0002IA" label="utóneve / Given name " labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]I2" webLength="4" wId="FG7_V9_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG7_V10">
-                <Field id="0CXXXXC0002JA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]J2" webLength="4" wId="FG7_V10_F1" calculated="false" default="false" dynList="false" irids="8" matrixDelimiter="=" matrixFieldColNum="1" matrixFieldList="1" matrixId="egyseges_helyseg" maxLength="40" metaType="1" validation="false"/>
+                <Field id="0CXXXXC0002JA" label="Születési helye / Place of birth" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]J2" webLength="4" wId="FG7_V10_F1" calculated="false" default="false" dynList="false" irids="8" matrixDelimiter="=" matrixFieldColNum="1" matrixFieldList="1" matrixId="egyseges_helyseg" maxLength="40" metaType="1" validation="false"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG7_V11">
-                <Field id="0CXXXXC0002KA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[02]K2" webLength="4" wId="FG7_V11_F1" calculated="false" default="false" irids="3" mask="####-##-##" maxLength="8" metaType="2"/>
+                <Field id="0CXXXXC0002KA" label="születési ideje / Date of birth " labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[02]K2" webLength="4" wId="FG7_V11_F1" calculated="false" default="false" irids="3" mask="####-##-##" maxLength="8" metaType="2"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG7_V12">
-                <Field id="0CXXXXC0002LA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[02]L2" webLength="4" wId="FG7_V12_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                <Field id="0CXXXXC0002LA" label="A kedvezményezett foglalkoztatás kezdete / Start date of the beneficiary employment" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[02]L2" webLength="4" wId="FG7_V12_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG7_V13">
-                <Field id="0CXXXXC0002MA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]M2" webLength="4" wId="FG7_V13_F1" calculated="false" default="false" dynList="false" irids="3" mask="###" maxLength="3" metaType="1" validation="true" valuesListIndex="4"/>
+                <Field id="0CXXXXC0002MA" label="A kedvezményezett foglalkoztatás minősége / Code of the beneficiary employment" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]M2" webLength="4" wId="FG7_V13_F1" calculated="false" default="false" dynList="false" irids="3" mask="###" maxLength="3" metaType="1" validation="true" valuesListIndex="4"/>
             </Layout>
-            <Layout type="HORIZONTAL" wId="FG7_H14">
-                <Field id="0CXXXXC0002NA" label="" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[02]N2" webLength="4" wId="FG7_H14_F1" calculated="false" default="false" help="2608INTA_D_24229.html" irids="9" metaType="4"/>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG7_V14">
+                <Field id="0CXXXXC0002NA" label="Kérelmezem a természetes személyre vonatkozó, három vagy több gyermeket nevelő munkaerőpiacra lépő nők után érvényesíthető adókedvezmény igénybevételéhez szükséges, a családi pótlékra való jogosultságról szóló igazolás kiállítását. / I wish to apply for the issuance of a certificate proving the entitlement to family allowance for at least three children to claim the allowance available on natural person women raising three or more children, entering the labour market." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[02]N2" webLength="4" wId="FG7_V14_F1" calculated="false" default="false" help="2608INTA_D_24229.html" irids="9" metaType="4"/>
             </Layout>
         </FieldGroup>
         <FieldGroup chainId="120023" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="999" nextId="120024" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120029" name="Mezőcsoport" wId="FG8">
@@ -442,46 +442,46 @@
             <Fid>0CXXXXC0003NA</Fid>
             <EnabledView>VERTICAL</EnabledView>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_V1">
-                <Field id="0CXXXXC0003AA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A3" webLength="4" wId="FG8_V1_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                <Field id="0CXXXXC0003AA" label="Adóazonosító jele Tax identification code " labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A3" webLength="4" wId="FG8_V1_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_V2">
-                <Field id="0CXXXXC0003BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]B3" webLength="4" wId="FG8_V2_F1" calculated="false" default="false" irids="3" mask="###-###-###" maxLength="11" metaType="1"/>
+                <Field id="0CXXXXC0003BA" label="Társadalombiztosítási azonosító jele / Social security ID no. " labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]B3" webLength="4" wId="FG8_V2_F1" calculated="false" default="false" irids="3" mask="###-###-###" maxLength="11" metaType="1"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_V3">
-                <Field id="0CXXXXC0003CA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]C3" webLength="4" wId="FG8_V3_F1" calculated="false" default="false" dynList="false" irids="8" matrixDelimiter="=" matrixFieldColNum="1" matrixFieldList="1,2" matrixId="egyseges_titulus" maxLength="11" metaType="1" validation="false"/>
+                <Field id="0CXXXXC0003CA" label="Titulus / Title" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]C3" webLength="4" wId="FG8_V3_F1" calculated="false" default="false" dynList="false" irids="8" matrixDelimiter="=" matrixFieldColNum="1" matrixFieldList="1,2" matrixId="egyseges_titulus" maxLength="11" metaType="1" validation="false"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_V4">
-                <Field id="0CXXXXC0003DA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]D3" webLength="4" wId="FG8_V4_F1" calculated="false" default="false" irids="7" maxLength="40" metaType="1"/>
+                <Field id="0CXXXXC0003DA" label="Családi neve / Family name" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]D3" webLength="4" wId="FG8_V4_F1" calculated="false" default="false" irids="7" maxLength="40" metaType="1"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_V5">
-                <Field id="0CXXXXC0003EA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]E3" webLength="4" wId="FG8_V5_F1" calculated="false" default="false" irids="7" maxLength="40" metaType="1"/>
+                <Field id="0CXXXXC0003EA" label="utóneve / Given name " labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]E3" webLength="4" wId="FG8_V5_F1" calculated="false" default="false" irids="7" maxLength="40" metaType="1"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_V6">
-                <Field id="0CXXXXC0003FA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]F3" webLength="4" wId="FG8_V6_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                <Field id="0CXXXXC0003FA" label="Születési neve / Name at birth" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]F3" webLength="4" wId="FG8_V6_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_V7">
-                <Field id="0CXXXXC0003GA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]G3" webLength="4" wId="FG8_V7_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                <Field id="0CXXXXC0003GA" label="utóneve / Given name " labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]G3" webLength="4" wId="FG8_V7_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_V8">
-                <Field id="0CXXXXC0003HA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]H3" webLength="4" wId="FG8_V8_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                <Field id="0CXXXXC0003HA" label="Anyja születési neve / Mother´s name at birth " labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]H3" webLength="4" wId="FG8_V8_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_V9">
-                <Field id="0CXXXXC0003IA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]I3" webLength="4" wId="FG8_V9_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                <Field id="0CXXXXC0003IA" label="utóneve / Given name " labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]I3" webLength="4" wId="FG8_V9_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_V10">
-                <Field id="0CXXXXC0003JA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]J3" webLength="4" wId="FG8_V10_F1" calculated="false" default="false" dynList="false" irids="8" matrixDelimiter="=" matrixFieldColNum="1" matrixFieldList="1" matrixId="egyseges_helyseg" maxLength="40" metaType="1" validation="false"/>
+                <Field id="0CXXXXC0003JA" label="Születési helye / Place of birth" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]J3" webLength="4" wId="FG8_V10_F1" calculated="false" default="false" dynList="false" irids="8" matrixDelimiter="=" matrixFieldColNum="1" matrixFieldList="1" matrixId="egyseges_helyseg" maxLength="40" metaType="1" validation="false"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_V11">
-                <Field id="0CXXXXC0003KA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[02]K3" webLength="4" wId="FG8_V11_F1" calculated="false" default="false" irids="3" mask="####-##-##" maxLength="8" metaType="2"/>
+                <Field id="0CXXXXC0003KA" label="Születési ideje / Date of birth " labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[02]K3" webLength="4" wId="FG8_V11_F1" calculated="false" default="false" irids="3" mask="####-##-##" maxLength="8" metaType="2"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_V12">
-                <Field id="0CXXXXC0003LA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[02]L3" webLength="4" wId="FG8_V12_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                <Field id="0CXXXXC0003LA" label="A kedvezményezett foglalkoztatás kezdete / Start date of the beneficiary employment" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[02]L3" webLength="4" wId="FG8_V12_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
             </Layout>
             <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_V13">
-                <Field id="0CXXXXC0003MA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]M3" webLength="4" wId="FG8_V13_F1" calculated="false" default="false" dynList="false" irids="3" mask="###" maxLength="3" metaType="1" validation="true" valuesListIndex="4"/>
+                <Field id="0CXXXXC0003MA" label="A kedvezményezett foglalkoztatás minősége / Code of the beneficiary employment" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]M3" webLength="4" wId="FG8_V13_F1" calculated="false" default="false" dynList="false" irids="3" mask="###" maxLength="3" metaType="1" validation="true" valuesListIndex="4"/>
             </Layout>
-            <Layout type="HORIZONTAL" wId="FG8_H14">
-                <Field id="0CXXXXC0003NA" label="" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[02]N3" webLength="4" wId="FG8_H14_F1" calculated="false" default="false" help="2608INTA_D_24228.html" irids="9" metaType="4"/>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_V14">
+                <Field id="0CXXXXC0003NA" label="Kérelmezem a természetes személyre vonatkozó, három vagy több gyermeket nevelő munkaerőpiacra lépő nők után érvényesíthető adókedvezmény igénybevételéhez szükséges, a családi pótlékra való jogosultságról szóló igazolás kiállítását. / I wish to apply for the issuance of a certificate proving the entitlement to family allowance for at least three children to claim the allowance available on natural person women raising three or more children, entering the labour market." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[02]N3" webLength="4" wId="FG8_V14_F1" calculated="false" default="false" help="2608INTA_D_24228.html" irids="9" metaType="4"/>
             </Layout>
         </FieldGroup>
         <InputRule irid="1" irule="[A-Z]"/>
@@ -9385,6 +9385,7 @@
         </Menu>
         <Message id="1" msgLevel="warning">
             <CalcId>262</CalcId>
+            <CalcId>276</CalcId>
             <CalcId>58</CalcId>
             <CalcId>81</CalcId>
             <Msg>Ha a bevallás jellege mező üres, vagy értéke adózói javítás, helyesbítés, akkor az Önellenőrzés menüt nem lehet kitölteni. | If the nature of the declaration field is empty or its value is taxpayer correction or rectification, the Self-assessment tab cannot be completed.  (Hibakód=&lt;A023&gt;)</Msg>
@@ -9483,31 +9484,31 @@
             <CalcId>122</CalcId>
             <Msg>Ha a bevallás jellege H vagy O, a Kérelem menü nem tölthető ki! | If the nature of the declaration is H or O, the Application section cannot be filled out!  (Hibakód=&lt;A155&gt;)</Msg>
         </Message>
-        <Message id="4" msgLevel="error">
-            <CalcId>101000</CalcId>
-            <Msg>Ha az adózó adóazonosító jele rovat kitöltött a Főbizonylaton, akkor a részbizonylatból csak egyet lehet kitölteni. | If the taxpayer"s tax identification code is filled out on the main certificate, only one of the sub-certificates may be filled out.  (Hibakód=&lt;A005&gt;)</Msg>
+        <Message id="4" msgLevel="fatalerror">
+            <CalcId>56</CalcId>
+            <Msg>Legalább egy részbizonylatnak kitöltöttnek kell lennie. Kötelezően kitöltendő mezők: természetes személy adóazonosító jele, családi neve és utóneve, születési családi neve és utóneve, anyja neve és utóneve, születési helye, születési ideje, neme és állampolgársága. |  At least one sub-certificate of the certificate must be completed. Fields that are compulsory to fill out: tax identification code of the private individual, family and given names, family and given names at birth, mother"s family and given names, place and date of birth, sex, citizenship. (Hibakód=&lt;A014&gt;)</Msg>
         </Message>
         <Message id="5" msgLevel="error">
-            <CalcId>101001</CalcId>
-            <Msg>Egy bevallásban a részbizonylatokon egy társadalombiztosítási azonosító jel csak egyszer szerepelhet. | A social security identification number (TAJ) may only appear once on the sub-certificates in a declaration. (Hibakód=&lt;A012&gt;)</Msg>
+            <CalcId>9</CalcId>
+            <Msg>Ha az adózó adóazonosító jele rovat kitöltött a Főbizonylaton, akkor a részbizonylatból csak egyet lehet kitölteni. | If the taxpayer"s tax identification code is filled out on the main certificate, only one of the sub-certificates may be filled out.  (Hibakód=&lt;A005&gt;)</Msg>
         </Message>
         <Message id="6" msgLevel="error">
-            <CalcId>101002</CalcId>
-            <Msg>Legalább egy részbizonylatnak kitöltöttnek kell lennie. |  At least one sub-certificate of the certificate must be completed. (Hibakód=&lt;A014&gt;)</Msg>
+            <CalcId>100</CalcId>
+            <Msg>Egy bevallásban a részbizonylatokon egy társadalombiztosítási azonosító jel csak egyszer szerepelhet. | A social security identification number (TAJ) may only appear once on the sub-certificates in a declaration. (Hibakód=&lt;A012&gt;)</Msg>
         </Message>
         <Message id="7" msgLevel="error">
-            <CalcId>101003</CalcId>
+            <CalcId>57</CalcId>
             <Msg>Egy bevallásban a részbizonylatokon egy adóazonosító jel csak egyszer szerepelhet. | A tax identification number may only appear once on the sub-certificates in a declaration.  (Hibakód=&lt;A029&gt;)</Msg>
         </Message>
         <Message id="8" msgLevel="warning">
-            <CalcId>101004</CalcId>
+            <CalcId>250</CalcId>
             <Msg>Ellenőrizze a Főbizonylaton, hogy a bevallást ezer forintra kerekített értékben töltötte-e ki! |  Please check on the main certificate that you have filled in the taxdeclaration rounded to the nearest thousand forints!  (Hibakód=&lt;A050&gt;)</Msg>
         </Message>
         <Message id="9" msgLevel="warning">
-            <CalcId>101005</CalcId>
-            <CalcId>101006</CalcId>
-            <CalcId>101007</CalcId>
-            <CalcId>101008</CalcId>
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <CalcId>100004</CalcId>
             <CalcId>257</CalcId>
             <CalcId>257</CalcId>
             <CalcId>257</CalcId>
@@ -9516,7 +9517,7 @@
             <Msg>Ellenőrizze az Önellenőrzés menüben, hogy a bevallást ezer forintra kerekített értékben töltötte-e ki! | Please check in the self-assessment section that you have rounded the tax declaration to the nearest thousand forints!  (Hibakód=&lt;A100&gt;)</Msg>
         </Message>
         <Message id="10" msgLevel="warning">
-            <CalcId>101009</CalcId>
+            <CalcId>110</CalcId>
             <CalcId>107</CalcId>
             <CalcId>107</CalcId>
             <CalcId>107</CalcId>
@@ -9562,9 +9563,9 @@
             <Msg>Ellenőrizze, hogy a Kérelem menüt kizárólag olyan természetes személyre vonatkozóan töltötte ki, aki anyasági ellátásban részesült, illetve részesül és korábbi kifizetőjénél ismételten munkába áll. | Please check that you have completed the Application section only for natural persons who have received or are receiving maternity leave benefits and are returning to work with their previous employer. (Hibakód=&lt;A153&gt;)</Msg>
         </Message>
         <Message id="11" msgLevel="error">
-            <CalcId>101010</CalcId>
-            <CalcId>100002</CalcId>
-            <CalcId>100003</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100007</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
         <Message id="12" msgLevel="error">
@@ -9919,11 +9920,11 @@
             <Msg>Futtassa a számított mezők újraszámítását! (Hibakód=&lt;1052000/w010&gt;)</Msg>
         </Message>
         <Message id="65" msgLevel="warning">
-            <CalcId>100012</CalcId>
-            <CalcId>100011</CalcId>
-            <CalcId>100009</CalcId>
+            <CalcId>100016</CalcId>
+            <CalcId>100015</CalcId>
+            <CalcId>100013</CalcId>
+            <CalcId>100014</CalcId>
             <CalcId>100010</CalcId>
-            <CalcId>100006</CalcId>
             <Msg>Ellenőrizze, hogy valóban ezer forintban adta meg az adatot! (Hibakód=&lt;m005&gt;)</Msg>
         </Message>
         <SearchFieldGroupId>120002</SearchFieldGroupId>
